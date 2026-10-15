@@ -1,2 +1,2 @@
 - [Manifest](/tgirldog/dktransguide/wiki/Manifest)
-- [Om guiden](/tgirldog/dktransguide/wiki/omguiden)
+- [Om guiden](/tgirldog/dktransguide/wiki/Om-guiden)
