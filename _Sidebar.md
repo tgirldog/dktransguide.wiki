@@ -1,1 +1,1 @@
-- [Manifest](/Manifest)
+- [Manifest](/tgirldog/dktransguide/wiki/Manifest)
