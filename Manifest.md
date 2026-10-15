@@ -1,0 +1,3 @@
+# Manifest
+
+Det bliver sværere og sværere at være transperson i Danmark. Vi sidder fast på ventelister i årevis og bliver afvist af CKI uden fornuftig grund. De holder behandling fra os, og der er ingen tegn på, at det bliver bedre foreløbigt. Derfor er det afgørende, at vi finder vores egne måder at få den kønsbekræftende behandling, vi har brug for. Jeg har lavet denne guide, fordi transpersoner fortjener autonomi og adgang til retfærdig og sikker behandling, uanset hvad CKI mener.
